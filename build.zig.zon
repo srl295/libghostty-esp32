@@ -1,0 +1,17 @@
+.{
+    .name = .libghostty_esp32,
+    .version = "0.1.0",
+    .fingerprint = 0xe9c31f4187d59a8c,
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{
+        .ghostty = .{
+            .url = "https://github.com/ghostty-org/ghostty/archive/2c854a1aa42c96ec484f136fdd38d060bd6a7683.tar.gz",
+            .hash = "ghostty-1.3.2-dev-5UdBCyy7YAXIBqNDI9FW2eSAUooIso7iozWxcH-qziCt",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}

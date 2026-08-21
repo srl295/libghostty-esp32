@@ -1,0 +1,14 @@
+.direnv
+.cache
+result
+result-*
+
+.zig-cache
+zig-pkg/
+zig-out
+
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+dependencies.lock
