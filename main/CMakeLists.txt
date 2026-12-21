@@ -21,12 +21,12 @@ add_custom_command(
         --build-file ${CMAKE_SOURCE_DIR}/build.zig
         -Doptimize=ReleaseSafe
         -Dtarget=xtensa-freestanding-none
-        -Dcpu=esp32
+        -Dcpu=esp32s3
         --prefix ${CMAKE_CURRENT_BINARY_DIR}
         --cache-dir ${CMAKE_BINARY_DIR}/zig-cache
     DEPENDS ${ZIG_SOURCES}
     WORKING_DIRECTORY ${CMAKE_SOURCE_DIR}
-    COMMENT "Compiling Zig app for xtensa-esp32"
+    COMMENT "Compiling Zig app for xtensa-esp32s3"
     VERBATIM
 )
 
